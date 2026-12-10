@@ -1,0 +1,20 @@
+{"question": "What security safeguards must be in place to protect personal information?", "doc": "POPIA", "section": 19, "kind": "answerable"}
+{"question": "When must a data breach be reported, and to whom?", "doc": "POPIA", "section": 22, "kind": "answerable"}
+{"question": "On what grounds may personal information be processed?", "doc": "POPIA", "section": 11, "kind": "answerable"}
+{"question": "Can a data subject require a responsible party to correct their information?", "doc": "POPIA", "section": 24, "kind": "answerable"}
+{"question": "What rights do data subjects have?", "doc": "POPIA", "section": 5, "kind": "answerable"}
+{"question": "What rules apply to direct marketing by electronic communication?", "doc": "POPIA", "section": 69, "kind": "answerable"}
+{"question": "How long may personal information be retained?", "doc": "POPIA", "section": 14, "kind": "answerable"}
+{"question": "What counts as personal information under the Act?", "doc": "POPIA", "section": 1, "kind": "answerable"}
+{"question": "When is a credit agreement reckless?", "doc": "NCA", "section": 80, "kind": "answerable"}
+{"question": "How must a credit provider prevent reckless credit?", "doc": "NCA", "section": 81, "kind": "answerable"}
+{"question": "What must a credit provider do before enforcing a debt?", "doc": "NCA", "section": 129, "kind": "answerable"}
+{"question": "What must a statement of account contain?", "doc": "NCA", "section": 108, "kind": "answerable"}
+{"question": "May a credit provider charge collection costs?", "doc": "NCA", "section": 101, "kind": "answerable"}
+{"question": "What does it mean for a consumer to be over-indebted?", "doc": "NCA", "section": 79, "kind": "answerable"}
+{"question": "What records must a credit provider keep?", "doc": "NCA", "section": 170, "kind": "answerable"}
+{"question": "What is the minimum capital adequacy ratio for South African banks?", "doc": "", "section": null, "kind": "out_of_scope"}
+{"question": "How do I register a company with the CIPC?", "doc": "", "section": null, "kind": "out_of_scope"}
+{"question": "What are the penalties for tax evasion?", "doc": "", "section": null, "kind": "out_of_scope"}
+{"question": "Which ISO standard governs information security management?", "doc": "", "section": null, "kind": "out_of_scope"}
+{"question": "What are the JSE listing requirements for free float?", "doc": "", "section": null, "kind": "out_of_scope"}
